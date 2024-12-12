@@ -4,10 +4,10 @@ The **Dashboard Report** DSF plugin process, see [description](Dashboard-Report-
 
 ## v1.0.x.x
 
-- [Process Description](Dashboard-Report-Description-v1.0.x.x)
-- [Process Deployment](Dashboard-Report-Deployment-v1.0.x.x)
-- [Process Configuration](Dashboard-Report-Configuration-v1.0.x.x)
-- [Process Preparation & Start](Dashboard-Report-DIC-Process-Control-v1.0.x.x)
+- [Process Description](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/wiki/Dashboard-Report-Configuration-v1.0.x.x)
+- [Process Deployment](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/wiki/Dashboard-Report-Deployment-v1.0.0.0)
+- [Process Configuration](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/wiki/Dashboard-Report-Configuration-v1.0.x.x)
+- [Process Preparation & Start](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/wiki/Dashboard-Report-DIC-Process-Control-v1.0.x.x)
 
 
 ## Archive
