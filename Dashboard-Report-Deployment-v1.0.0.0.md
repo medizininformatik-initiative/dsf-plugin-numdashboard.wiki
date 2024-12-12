@@ -26,14 +26,14 @@ Deploying the **Dashboard Report** process plugin involves copying the process j
     ```diff
     @@ +45,1 @@
            DEV_DSF_BPE_PROCESS_EXCLUDED: |
-    +        medizininformatik-initiativede_reportReceive|1.0
+    +        netzwerk-universitaetsmedizinde_reportReceive|1.0
     ```
     - **HRP:**
     ```diff
     @@ +45,2 @@
            DEV_DSF_BPE_PROCESS_EXCLUDED: |
-    +        medizininformatik-initiativede_reportAutostart|1.0
-    +        medizininformatik-initiativede_reportSend|1.0
+    +        netzwerk-universitaetsmedizinde_reportAutostart|1.0
+    +        netzwerk-universitaetsmedizinde_reportSend|1.0
     ```
 
     _Additional processes may be listed in your process exclude config._
