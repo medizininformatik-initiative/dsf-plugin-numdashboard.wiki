@@ -46,4 +46,4 @@ Deploying the **Dashboard Report** process plugin involves copying the process j
 
 ## Preparations & Starting the Dashboard Report Autostart/Send Process
 
-- How to start/stop the Dashboard Report DIC Autostart Process and to start Dashboard Report DIC Send Process is described [here](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/wiki/Dashboard-Report-Deployment-v1.0.0.0#preparations--starting-the-dashboard-report-autostartsend-process).
+- How to start/stop the Dashboard Report DIC Autostart Process and to start Dashboard Report DIC Send Process is described [here](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/wiki/Dashboard-Report-DIC-Process-Control-v1.0.x.x#startstop-of-dic-processes).
