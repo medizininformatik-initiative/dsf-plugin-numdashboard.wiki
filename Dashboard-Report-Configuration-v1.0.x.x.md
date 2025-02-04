@@ -45,8 +45,12 @@ The **Dashboard Report** process has to be configured using the following mandat
 ### BACKEND_URL
 **DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_URL**
 - **Property:** de.netzwerk.universitaetsmedizin.dashboard.report.backend.url
-- **Required:** Yes
+- **Required:** No
 - **Processes:** netzwerk-universitaetsmedizinde_reportSend
 - **Description:** NUM-Dashboard-Rest-Endpoint
-- **Example productive:** `https://numdashboard.ukbonn.de`
-- **Example development:** `https://numdashboard-dev.ukbonn.de`
+- **Possible Values:**
+1. `DEV` --> `https://numdashboard-dev.ukbonn.de`
+2. `TEST` --> `https://numdashboard-test.ukbonn.de`
+3. `PROD` --> `https://numdashboard.ukbonn.de`
+- **Default productive BPE:** `https://numdashboard.ukbonn.de`
+- **Default test BPE:** `https://numdashboard-test.ukbonn.de`
