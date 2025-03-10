@@ -42,8 +42,8 @@ The **Dashboard Report** process has to be configured using the following mandat
 - **Description:** Password for authentication at local DDP-Endpoint
 - **Example:** `pwd`
 
-### BACKEND_URL
-**DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_URL**
+### BACKEND_TYPE
+**DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_TYPE**
 - **Property:** de.netzwerk.universitaetsmedizin.dashboard.report.backend.url
 - **Required:** No
 - **Processes:** netzwerk-universitaetsmedizinde_reportSend
