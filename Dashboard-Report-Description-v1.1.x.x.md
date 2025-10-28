@@ -3,16 +3,16 @@ The **Dashboard Report** is a DSF plugin process which can be used by data integ
 The infrastructure and communication messages on which the process is based can be seen in the following figure. The plugin use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the processes.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="figures/dashboardreport-v1.0.x.x-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="figures/dashboardreport-v1.0.x.x-light.svg">
-  <img alt="Dashboard Report: Process Figure" src="figures/dashboardreport-v1.0.x.x-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="figures/dashboardreport-v1.1.x.x-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="figures/dashboardreport-v1.1.x.x-light.svg">
+  <img alt="Dashboard Report: Process Figure" src="figures/dashboardreport-v1.1.x.x-light.svg">
 </picture>
 
 To operate the Dashboard Report process plugin the Dashboard Data Processor (DDP) must be installed on the DIC as a separate component of the DIC infrastructure. The DDP is connected to the DIC FHIR store and extracts aggregated data in accordance with the dataset description the NUM Dashboard is based on.
 
 The **DIC Autostart Process** launches the **DIC Send Process** according to a definable schedule. The first step in the DIC Send Process is to retrieve aggregated data from the DDP (as a JSON data file) and store it as a report on the local DSF-FHIR server. Within an optional user task, the DIC is requested by email to view and approve the generated JSON file. The DIC Send Process terminates if no approval is granted within a defined time range. Otherwise, the **HRP Dashboard Receive Process** is triggered at the HRP site, which extracts the aggregated data from the report and transfers it to the NUM Dashboard. The process of the sending site is informed whether the integration of the data into the NUM Dashboard was successful. Responsible users at the location are informed by email about the success or termination of the respective sending process.
 
-The report process in `v1.0.x.x` is composed of 3 different subprocesses:
+The report process in `v1.1.x.x` is composed of 3 different subprocesses:
 
 
 ## DIC Autostart Process
